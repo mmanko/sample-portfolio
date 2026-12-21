@@ -103,22 +103,28 @@
   addEventListener("scroll", upState, { passive: true });
   upState();
 
-  // Moving word marquees under the hero on every page.
-  // Two styles shown for now so they can be compared: elegant capitals (1) and gold script (3).
+  // Moving word marquee (gold script) under the hero on every page.
   const ph = document.querySelector(".page-hero, .hero");
   if (ph) {
     const words = ["Weddings", "Pre-wedding", "Song shoots", "Haldi", "Mehendi", "Film shoots", "Maternity", "Reels"];
     const band = (cls) => `<div class="marquee ${cls}" aria-hidden="true"><div class="marquee-track">${[...words, ...words].map((w) => `<span>${w}</span>`).join("")}</div></div>`;
-    ph.insertAdjacentHTML("afterend", band("m-caps") + band("m-script"));
+    ph.insertAdjacentHTML("afterend", band("m-script"));
   }
+
+  // Collage photos get a small random tilt once, as the page loads
+  document.querySelectorAll(".collage .photo").forEach((el, i) => {
+    const deg = i === 0 ? -(1 + Math.random() * 2.5) : 2 + Math.random() * 4;
+    setTimeout(() => el.style.setProperty("--tilt", deg.toFixed(1) + "deg"), 700 + i * 250);
+  });
 
   // Viewfinder timecode (home page): runs at 24 frames per second
   const tc = document.querySelector(".vf-tc");
   if (tc) {
-    const t0 = performance.now() - (12 * 60 + 47) * 1000;
+    // Loops a 30-second "take": 00:00:00:00 to 00:00:29:23, then starts again.
+    const t0 = performance.now();
     const pad = (n) => String(n).padStart(2, "0");
     const tick = () => {
-      const ms = performance.now() - t0, s = Math.floor(ms / 1000);
+      const ms = (performance.now() - t0) % 30000, s = Math.floor(ms / 1000);
       tc.textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}:${pad(Math.floor((ms % 1000) / (1000 / 24)))}`;
       requestAnimationFrame(tick);
     };

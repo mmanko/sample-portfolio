@@ -3,7 +3,7 @@ Run after editing:  /opt/homebrew/bin/python3 tools/build_pages.py
 Bump V to make browsers fetch fresh CSS/JS after a change."""
 from pathlib import Path
 
-V = "14"
+V = "15"
 ROOT = Path(__file__).resolve().parent.parent
 
 HEAD = """<!DOCTYPE html>
