@@ -84,6 +84,13 @@ document.querySelectorAll(".film").forEach((film) => {
   });
 });
 
+// Light / dark theme switch (remembered on this device)
+document.querySelector(".theme-toggle").addEventListener("click", () => {
+  const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", next);
+  localStorage.setItem("theme", next);
+});
+
 // Mobile menu
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".nav");
