@@ -71,6 +71,10 @@ h3 { font-size: 1.6rem; }
 .site-header { position: sticky; top: 0; z-index: 40; display: flex; align-items: center; justify-content: space-between; padding: 14px 4%; background: var(--header-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .logo { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; text-decoration: none; }
 .logo span { color: var(--gold-dark); font-style: italic; }
+.logo { display: inline-flex; align-items: center; gap: 12px; }
+.logo img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--line); }
+.footer-brand { display: inline-flex; align-items: center; gap: 10px; margin: 0; }
+.footer-brand img { width: 36px; height: 36px; border-radius: 50%; }
 .nav { display: flex; gap: 28px; align-items: center; margin-left: auto; }
 .nav a:not(.btn) { text-decoration: none; font-size: .95rem; color: var(--ink-soft); }
 .nav a:not(.btn):hover { color: var(--ink); }
