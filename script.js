@@ -115,4 +115,8 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
+// Social icons: copy into the footer; links not shared yet do nothing when clicked.
+document.getElementById("footer-social").innerHTML = document.querySelector(".contact .social").innerHTML;
+document.querySelectorAll(".social a.soon").forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
+
 document.getElementById("year").textContent = new Date().getFullYear();
