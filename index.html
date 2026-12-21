@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Hour Studio · Wedding Photography &amp; Films (Sample Site)</title>
+  <meta name="description" content="Sample portfolio website for a photography and film studio. Demo content only.">
+  <meta property="og:title" content="Golden Hour Studio · Sample portfolio site">
+  <meta property="og:description" content="Wedding photography, pre-wedding shoots and films. A demo website.">
+  <meta property="og:image" content="https://picsum.photos/id/110/1200/630">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23c8a165'/></svg>">
+</head>
+<body>
+  <div class="demo-banner">Sample website for demonstration. Studio name, photos and text are placeholders.</div>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#top">Golden Hour <span>Studio</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#films">Films</a>
+      <a href="#about">About</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact" class="btn btn-small">Enquire</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img class="hero-img" src="https://picsum.photos/id/110/1920/1200" alt="" fetchpriority="high">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Wedding · Pre-wedding · Films</p>
+      <h1>Stories told in<br><em>golden light</em></h1>
+      <p class="lead">Candid photography and cinematic films for couples who want to remember how it felt, not just how it looked.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn">View our work</a>
+        <a href="#contact" class="btn btn-ghost">Check your date</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro container">
+    <div class="stats">
+      <div><strong>350+</strong><span>Weddings</span></div>
+      <div><strong>12</strong><span>Years</span></div>
+      <div><strong>40+</strong><span>Cities</span></div>
+      <div><strong>4.9★</strong><span>Google rating</span></div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section container">
+    <div class="section-head">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Recent work</h2>
+    </div>
+    <div class="filters" role="tablist">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="wedding">Weddings</button>
+      <button class="filter" data-filter="prewedding">Pre-wedding</button>
+      <button class="filter" data-filter="maternity">Maternity</button>
+      <button class="filter" data-filter="events">Events</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="films" class="section films-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Films</p>
+        <h2>Wedding films &amp; reels</h2>
+        <p class="muted">Click a film to play. Videos load only when you press play, so the page stays fast.</p>
+      </div>
+      <div class="films">
+        <div class="film">
+          <img src="https://picsum.photos/id/164/960/540" alt="" loading="lazy">
+          <button class="play" aria-label="Play film: Aanya and Rohan">▶</button>
+          <div class="film-meta"><h3>Aanya &amp; Rohan</h3><span>Udaipur · Highlight film</span></div>
+        </div>
+        <div class="film">
+          <img src="https://picsum.photos/id/142/960/540" alt="" loading="lazy">
+          <button class="play" aria-label="Play film: Meera and Kabir">▶</button>
+          <div class="film-meta"><h3>Meera &amp; Kabir</h3><span>Goa · Pre-wedding reel</span></div>
+        </div>
+        <div class="film">
+          <img src="https://picsum.photos/id/193/960/540" alt="" loading="lazy">
+          <button class="play" aria-label="Play film: Simran and Arjun">▶</button>
+          <div class="film-meta"><h3>Simran &amp; Arjun</h3><span>Shimla · Teaser</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section container about">
+    <img src="https://picsum.photos/id/91/800/1000" alt="Placeholder portrait of the studio founder" loading="lazy">
+    <div>
+      <p class="eyebrow">About us</p>
+      <h2>A small team that shows up early and stays late</h2>
+      <p>We are a husband-and-wife led team of photographers and filmmakers. We keep our work honest and unposed: real laughter, quiet glances and the chaos of the baraat.</p>
+      <p>Every couple gets a private online gallery within three weeks, and a highlight film within six.</p>
+      <ul class="ticks">
+        <li>Candid and traditional coverage</li>
+        <li>Drone shoots (where permitted)</li>
+        <li>Premium albums printed in India</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow">Kind words</p>
+        <h2>From our couples</h2>
+      </div>
+      <div class="quotes">
+        <blockquote>
+          <p>“They made us forget there was a camera. The film made both our families cry.”</p>
+          <cite>Priya &amp; Vikram</cite>
+        </blockquote>
+        <blockquote>
+          <p>“Calm, organised and so much fun. The photos arrived earlier than promised.”</p>
+          <cite>Neha &amp; Aditya</cite>
+        </blockquote>
+        <blockquote>
+          <p>“Our pre-wedding in the hills felt like a holiday, and the pictures are art.”</p>
+          <cite>Ishita &amp; Karan</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="section container">
+    <div class="section-head center">
+      <p class="eyebrow">Packages</p>
+      <h2>Starting prices</h2>
+      <p class="muted">Every wedding is different. These are sample prices to show the layout.</p>
+    </div>
+    <div class="packages">
+      <div class="package">
+        <h3>Pre-wedding</h3>
+        <p class="price">₹35,000<span> onwards</span></p>
+        <ul><li>One day, two locations</li><li>40 edited photos</li><li>60-second reel</li></ul>
+        <a href="#contact" class="btn btn-outline">Enquire</a>
+      </div>
+      <div class="package featured">
+        <span class="badge">Most popular</span>
+        <h3>Wedding</h3>
+        <p class="price">₹1,50,000<span> onwards</span></p>
+        <ul><li>Two days, two photographers</li><li>Candid + traditional</li><li>Highlight film + album</li></ul>
+        <a href="#contact" class="btn">Enquire</a>
+      </div>
+      <div class="package">
+        <h3>Events &amp; Maternity</h3>
+        <p class="price">₹15,000<span> onwards</span></p>
+        <ul><li>Up to four hours</li><li>Online gallery</li><li>Edited highlights</li></ul>
+        <a href="#contact" class="btn btn-outline">Enquire</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Tell us about your day</h2>
+        <p>Share your date and city and we will reply within a day. WhatsApp is the quickest way to reach us.</p>
+        <ul class="contact-list">
+          <li><span>WhatsApp</span> +91 90000 00000</li>
+          <li><span>Email</span> hello@example.com</li>
+          <li><span>Studio</span> Sector 17, Chandigarh</li>
+          <li><span>Instagram</span> @goldenhour.sample</li>
+        </ul>
+      </div>
+      <form class="form" id="enquiry">
+        <label>Your names<input name="name" required placeholder="Aanya & Rohan"></label>
+        <div class="row">
+          <label>Event date<input type="date" name="date"></label>
+          <label>City<input name="city" placeholder="Jaipur"></label>
+        </div>
+        <label>What are you planning?
+          <select name="type"><option>Wedding</option><option>Pre-wedding</option><option>Maternity</option><option>Event</option></select>
+        </label>
+        <label>Message<textarea name="msg" rows="3" placeholder="Anything we should know"></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+        <p class="form-note">Demo form: it opens WhatsApp with your message filled in. Nothing is stored.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Golden Hour Studio (sample). Photos: Lorem Picsum placeholders.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/919000000000?text=Hi%2C%20I%27d%20like%20to%20check%20a%20date" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0-.3-.1-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5v-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2.7 1.1 3.2.9 3.8.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous photo">‹</button>
+    <img alt="">
+    <button class="lb-next" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
