@@ -1,6 +1,6 @@
 # Sample portfolio site (demo for prospective clients)
 
-A one-page photography and films portfolio for a made-up studio, "Golden Hour Studio".
+A one-page photography and films portfolio for SB Films (sbfilms.in), with placeholder photos and contact details.
 Plain HTML, CSS and JavaScript: no build step, so it runs on GitHub Pages as is.
 
 Photos are Lorem Picsum placeholders and the sample film is a CC0 clip from MDN.
