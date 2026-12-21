@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · SB Films (Sample Site)</title>
+  <meta name="description" content="Check your date with SB Films.">
+  <meta property="og:title" content="Contact · SB Films (Sample Site)">
+  <meta property="og:description" content="Check your date with SB Films.">
+  <meta property="og:image" content="https://picsum.photos/id/110/1200/630">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/site.css?v=11">
+  <link rel="icon" href="assets/logo-mark.jpg">
+  <link rel="apple-touch-icon" href="assets/logo-mark.jpg">
+</head>
+<body data-page="contact">
+
+  <section class="page-hero">
+    <img class="photo" src="https://picsum.photos/id/195/1920/1100" alt="">
+    <div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+      <p class="eyebrow">Contact</p>
+      <h1>Let's talk about <em>your day</em></h1>
+      
+    </div>
+  </section>
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Say hello</p>
+        <h2>We reply within <em>a day</em></h2>
+        <p class="muted">Share your date and city. WhatsApp is the quickest way to reach us.</p>
+        <ul class="contact-list">
+          <li><span>WhatsApp</span> +91 90000 00000 (placeholder)</li>
+          <li><span>Email</span> hello@example.com (placeholder)</li>
+          <li><span>Studio</span> Chandigarh</li>
+          <li><span>Instagram</span> <a href="https://www.instagram.com/sb_films_official/" target="_blank" rel="noopener">@sb_films_official</a></li>
+        </ul>
+        <div class="social" id="contact-social"></div>
+        <div class="map-card"><img src="https://picsum.photos/id/57/900/440" alt="" loading="lazy"><div><b style="font-family:var(--serif);font-size:1.4rem">Find the studio</b><span class="muted">Google Maps link coming soon</span></div></div>
+      </div>
+      <form class="form reveal d1" id="enquiry">
+        <h3>Check your date</h3>
+        <label>Your names<input name="name" required placeholder="Aanya & Rohan"></label>
+        <div class="row">
+          <label>Event date<input type="date" name="date"></label>
+          <label>City<input name="city" placeholder="Jaipur"></label>
+        </div>
+        <div><p style="font-size:.82rem;font-weight:500;margin:0 0 8px">What are you planning?</p>
+          <div class="chips">
+            <label><input type="radio" name="type" value="Wedding" checked><span>Wedding</span></label>
+            <label><input type="radio" name="type" value="Pre-wedding"><span>Pre-wedding</span></label>
+            <label><input type="radio" name="type" value="Maternity"><span>Maternity</span></label>
+            <label><input type="radio" name="type" value="Event"><span>Event</span></label>
+          </div></div>
+        <label>Anything else?<textarea name="msg" rows="4" placeholder="Number of days, functions, ideas…"></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+        <p class="form-note">Demo form: it opens WhatsApp with your message filled in. Nothing is stored.</p>
+      </form>
+    </div>
+  </section>
+
+  <script src="js/data.js?v=11"></script>
+  <script src="js/common.js?v=11"></script>
+  <script src="js/pages.js?v=11"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packages · SB Films (Sample Site)</title>
+  <meta name="description" content="Sample packages and prices.">
+  <meta property="og:title" content="Packages · SB Films (Sample Site)">
+  <meta property="og:description" content="Sample packages and prices.">
+  <meta property="og:image" content="https://picsum.photos/id/110/1200/630">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/site.css?v=11">
+  <link rel="icon" href="assets/logo-mark.jpg">
+  <link rel="apple-touch-icon" href="assets/logo-mark.jpg">
+</head>
+<body data-page="packages">
+
+  <section class="page-hero">
+    <img class="photo" src="https://picsum.photos/id/112/1920/1100" alt="">
+    <div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Packages</div>
+      <p class="eyebrow">Packages</p>
+      <h1>Simple, honest <em>pricing</em></h1>
+      <p>Sample prices to show the layout. Every wedding is different, so we always send a custom quote.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="packages">
+        <div class="package reveal">
+          <p class="eyebrow">Pre-wedding</p><h3>Golden Hour</h3>
+          <p class="price">₹35,000 <small>onwards</small></p>
+          <ul><li>One day, two locations</li><li>40 edited photos</li><li>60-second reel</li><li>Outfit and location ideas</li></ul>
+          <a href="contact.html?pkg=Pre-wedding" class="btn btn-line">Enquire</a>
+        </div>
+        <div class="package featured reveal d1">
+          <span class="badge">Most loved</span>
+          <p class="eyebrow">Wedding</p><h3>The Full Story</h3>
+          <p class="price">₹1,50,000 <small>onwards</small></p>
+          <ul><li>Two days, two photographers</li><li>Candid + traditional coverage</li><li>Cinematic highlight film</li><li>Premium printed album</li><li>Drone (where permitted)</li></ul>
+          <a href="contact.html?pkg=Wedding" class="btn">Enquire <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="package reveal d2">
+          <p class="eyebrow">Events &amp; maternity</p><h3>Little Moments</h3>
+          <p class="price">₹15,000 <small>onwards</small></p>
+          <ul><li>Up to four hours</li><li>Online gallery</li><li>Edited highlights</li><li>Same-week delivery</li></ul>
+          <a href="contact.html?pkg=Event" class="btn btn-line">Enquire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal"><p class="eyebrow">Add-ons</p><h2>Make it <em>yours</em></h2></div>
+      <div class="addons">
+        <div class="addon reveal"><b>Extra day</b><span>₹40,000</span></div>
+        <div class="addon reveal d1"><b>Same-day edit</b><span>₹25,000</span></div>
+        <div class="addon reveal d2"><b>Drone coverage</b><span>₹12,000</span></div>
+        <div class="addon reveal d3"><b>Extra album</b><span>₹18,000</span></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/data.js?v=11"></script>
+  <script src="js/common.js?v=11"></script>
+  <script src="js/pages.js?v=11"></script>
+</body>
+</html>
