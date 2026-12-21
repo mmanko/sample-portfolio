@@ -3,7 +3,7 @@ Run after editing:  /opt/homebrew/bin/python3 tools/build_pages.py
 Bump V to make browsers fetch fresh CSS/JS after a change."""
 from pathlib import Path
 
-V = "16"
+V = "17"
 ROOT = Path(__file__).resolve().parent.parent
 
 HEAD = """<!DOCTYPE html>
@@ -219,7 +219,7 @@ PAGES["about.html"] = dict(page="about", hero=False, title="About · SB Films (S
         <p class="eyebrow">Our story</p>
         <h2>It started with one camera and <em>a cousin's wedding</em></h2>
         <p class="muted">Twelve years and 350 weddings later, we still shoot every wedding as if it were family. We work in small teams, plan everything with you beforehand, and deliver on time.</p>
-        <p class="muted">We're based in Chandigarh and travel wherever the story is: palaces in Rajasthan, beaches in Goa, hill stations up north.</p>
+        <p class="muted">We're based in Kathua, Jammu &amp; Kashmir, and travel wherever the story is: palaces in Rajasthan, beaches in Goa, hill stations up north.</p>
       </div>
       <div class="collage reveal d1">
         <div class="photo p1 reveal-img"><img src="https://picsum.photos/id/91/900/1000" alt="" loading="lazy"></div>
@@ -321,7 +321,7 @@ PAGES["contact.html"] = dict(page="contact", hero=False, title="Contact · SB Fi
         <ul class="contact-list">
           <li><span>WhatsApp</span> +91 90000 00000 (placeholder)</li>
           <li><span>Email</span> hello@example.com (placeholder)</li>
-          <li><span>Studio</span> Chandigarh</li>
+          <li><span>Studio</span> Kathua, Jammu &amp; Kashmir</li>
           <li><span>Instagram</span> <a href="https://www.instagram.com/sb_films_official/" target="_blank" rel="noopener">@sb_films_official</a></li>
         </ul>
         <div class="social" id="contact-social"></div>

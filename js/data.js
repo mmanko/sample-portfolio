@@ -7,7 +7,7 @@ const SITE = {
   whatsapp: "919000000000", // placeholder
   phone: "+91 90000 00000", // placeholder
   email: "hello@example.com", // placeholder
-  city: "Chandigarh",
+  city: "Kathua, Jammu & Kashmir",
   instagram: "https://www.instagram.com/sb_films_official/",
   instagramHandle: "@sb_films_official",
   facebook: "", // not shared yet
@@ -53,10 +53,10 @@ const ALBUMS = [
   { slug: "ishita-karan", title: "Ishita & Karan", cat: "weddings", place: "Jaipur", date: "Jan 2026", cover: 195,
     story: "A palace courtyard, fairy lights for miles and a baraat that arrived on vintage cars.",
     photos: [195, 142, 193, 111, 21, 158, 164, 42, 155] },
-  { slug: "sangeet-night", title: "Sangeet Night", cat: "events", place: "Chandigarh", date: "Oct 2025", cover: 158,
+  { slug: "sangeet-night", title: "Sangeet Night", cat: "events", place: "Kathua", date: "Oct 2025", cover: 158,
     story: "Choreographed chaos, surprise performances and an aunty who stole the show.",
     photos: [158, 195, 42, 163, 104, 102, 116, 184] },
-  { slug: "dil-da-raah", title: "Dil Da Raah", cat: "song-shoots", place: "Chandigarh", date: "Sep 2025", cover: 158,
+  { slug: "dil-da-raah", title: "Dil Da Raah", cat: "song-shoots", place: "Kathua", date: "Sep 2025", cover: 158,
     story: "A Punjabi single shot over two nights: a stage, a crowd of 200 and a lot of fog machine.",
     photos: [158, 195, 163, 184, 42, 117, 149, 171] },
   { slug: "last-light", title: "Last Light", cat: "film-shoots", place: "Kasauli", date: "Jul 2025", cover: 184,
@@ -72,9 +72,9 @@ const FILMS = [
   { title: "Meera & Kabir", kind: "Pre-wedding reel", place: "Shimla", poster: 129, length: "1:02", views: "112K" },
   { title: "Ishita & Karan", kind: "Teaser", place: "Jaipur", poster: 142, length: "0:58", views: "86K" },
   { title: "Simran & Arjun", kind: "Pre-wedding reel", place: "Punjab", poster: 112, length: "0:45", views: "64K" },
-  { title: "Sangeet Night", kind: "Event highlights", place: "Chandigarh", poster: 158, length: "2:30", views: "21K" },
+  { title: "Sangeet Night", kind: "Event highlights", place: "Kathua", poster: 158, length: "2:30", views: "21K" },
   { title: "Rhea & Dev", kind: "Wedding film", place: "Goa", poster: 164, length: "7:40", views: "39K" },
-  { title: "Dil Da Raah", kind: "Song shoot", place: "Chandigarh", poster: 158, length: "3:48", views: "240K" },
+  { title: "Dil Da Raah", kind: "Song shoot", place: "Kathua", poster: 158, length: "3:48", views: "240K" },
   { title: "Last Light", kind: "Short film", place: "Kasauli", poster: 184, length: "12:05", views: "18K" },
 ];
 
