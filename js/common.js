@@ -57,7 +57,7 @@
   footer.innerHTML = `
     <div class="footer-cta">
       <p class="eyebrow">Now booking 2027</p>
-      <h2>Let's tell <em>your</em> story</h2>
+      <h2>Let us tell <em>your</em> story</h2>
       <a class="btn" href="contact.html">Check your date ${ICONS.arrow}</a>
     </div>
     <div class="container footer-grid">
