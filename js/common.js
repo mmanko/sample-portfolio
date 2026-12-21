@@ -103,11 +103,26 @@
   addEventListener("scroll", upState, { passive: true });
   upState();
 
-  // Moving word marquee under each inner page's hero
-  const ph = document.querySelector(".page-hero");
+  // Moving word marquees under the hero on every page.
+  // Two styles shown for now so they can be compared: elegant capitals (1) and gold script (3).
+  const ph = document.querySelector(".page-hero, .hero");
   if (ph) {
     const words = ["Weddings", "Pre-wedding", "Song shoots", "Haldi", "Mehendi", "Film shoots", "Maternity", "Reels"];
-    ph.insertAdjacentHTML("afterend", `<div class="marquee" aria-hidden="true"><div class="marquee-track">${[...words, ...words].map((w) => `<span>${w}</span>`).join("")}</div></div>`);
+    const band = (cls) => `<div class="marquee ${cls}" aria-hidden="true"><div class="marquee-track">${[...words, ...words].map((w) => `<span>${w}</span>`).join("")}</div></div>`;
+    ph.insertAdjacentHTML("afterend", band("m-caps") + band("m-script"));
+  }
+
+  // Viewfinder timecode (home page): runs at 24 frames per second
+  const tc = document.querySelector(".vf-tc");
+  if (tc) {
+    const t0 = performance.now() - (12 * 60 + 47) * 1000;
+    const pad = (n) => String(n).padStart(2, "0");
+    const tick = () => {
+      const ms = performance.now() - t0, s = Math.floor(ms / 1000);
+      tc.textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}:${pad(Math.floor((ms % 1000) / (1000 / 24)))}`;
+      requestAnimationFrame(tick);
+    };
+    tick();
   }
 
   // Fill any empty social rows on the page

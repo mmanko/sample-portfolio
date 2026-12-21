@@ -3,7 +3,7 @@ Run after editing:  /opt/homebrew/bin/python3 tools/build_pages.py
 Bump V to make browsers fetch fresh CSS/JS after a change."""
 from pathlib import Path
 
-V = "12"
+V = "14"
 ROOT = Path(__file__).resolve().parent.parent
 
 HEAD = """<!DOCTYPE html>
@@ -18,7 +18,7 @@ HEAD = """<!DOCTYPE html>
   <meta property="og:image" content="https://picsum.photos/id/110/1200/630">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Pinyon+Script&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <script>
     (function () {{
       var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -83,20 +83,15 @@ PAGES["index.html"] = dict(page="home", hero=True, title="SB Films · Wedding Ph
     <div class="scroll-cue" aria-hidden="true"></div>
   </section>
 
-  <div class="marquee" aria-hidden="true"><div class="marquee-track">
-    {''.join(f'<span>{w}</span>' for w in ['Weddings','Pre-wedding','Song shoots','Haldi','Mehendi','Film shoots','Maternity','Reels']*2)}
-  </div></div>
-
   <section class="section">
     <div class="container intro-grid">
       <div class="collage reveal">
-        <div class="photo p1 reveal-img"><img src="https://picsum.photos/id/152/900/1000" alt="" loading="lazy"></div>
+        <div class="photo p1 reveal-img"><img src="https://picsum.photos/id/152/900/1000" alt="" loading="lazy">
+          <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i>
+            <span class="vf-rec">REC · 4K</span><span class="vf-focus"></span>
+            <span class="vf-brand"><img src="assets/logo-mark.jpg" alt="">SB <em>Films</em></span><span class="vf-tc">00:00:00:00</span>
+          </div></div>
         <div class="photo p2 reveal-img"><img src="https://picsum.photos/id/21/700/700" alt="" loading="lazy"></div>
-        <div class="badge-spin" aria-hidden="true">
-          <svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="60"/><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
-          <text><textPath href="#circ">SB Films • Stories in light • </textPath></text></svg>
-          <div class="mid"><img src="assets/logo-mark.jpg" alt=""></div>
-        </div>
       </div>
       <div class="reveal d1">
         <p class="eyebrow">More than photos</p>

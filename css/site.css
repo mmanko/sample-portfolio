@@ -155,17 +155,42 @@ body:not(.has-hero) { padding-top: 73px; }
 .crumbs a:hover { color: var(--gold-soft); }
 
 /* Marquee */
-.marquee { overflow: hidden; border-block: 1px solid var(--line); padding: 22px 0; background: var(--paper); }
-.marquee-track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
-.marquee span { font-family: var(--serif); font-size: clamp(1.8rem, 3.4vw, 2.8rem); font-style: italic; padding: 0 28px; white-space: nowrap; display: inline-flex; align-items: center; gap: 56px; }
-.marquee span::after { content: "✦"; font-style: normal; font-size: 1rem; color: var(--gold); }
-.marquee span:nth-child(even) { color: transparent; -webkit-text-stroke: 1px var(--ink-soft); }
+.marquee { overflow: hidden; border-bottom: 1px solid var(--line); background: var(--paper); }
+.marquee-track { display: flex; width: max-content; animation: marquee 45s linear infinite; }
+.marquee span { white-space: nowrap; display: inline-flex; align-items: center; }
+/* Style 1: elegant spaced capitals */
+.m-caps { padding: 18px 0; }
+.m-caps span { font-family: var(--serif); font-weight: 600; font-size: clamp(.95rem, 1.4vw, 1.15rem); letter-spacing: .32em; text-transform: uppercase; padding: 0 22px; gap: 44px; }
+.m-caps span::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+/* Style 3: gold script */
+.m-script { padding: 10px 0 14px; }
+.m-script .marquee-track { animation-direction: reverse; animation-duration: 55s; }
+.m-script span { font-family: "Pinyon Script", cursive; font-size: clamp(1.6rem, 2.6vw, 2.1rem); color: var(--gold-dark); padding: 0 20px; gap: 40px; }
+.m-script span::after { content: "✦"; font-family: var(--sans); font-size: .7rem; color: var(--gold); }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 .photo-marquee { overflow: hidden; padding: 10px 0 0; }
 .photo-marquee .marquee-track { gap: 14px; animation-duration: 60s; animation-direction: reverse; }
 .photo-marquee img { width: 260px; height: 186px; object-fit: cover; border-radius: 12px; filter: var(--photo-filter); }
 .photo-marquee:hover .marquee-track, .marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* Viewfinder overlay on the intro photo */
+.vf { position: absolute; inset: 14px; z-index: 2; color: #fff; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .74rem; letter-spacing: .08em; text-shadow: 0 1px 3px rgba(0,0,0,.6); pointer-events: none; }
+.vf i { position: absolute; width: 30px; height: 30px; border: 2px solid rgba(255,255,255,.9); }
+.vf i:nth-child(1) { top: 0; left: 0; border-right: 0; border-bottom: 0; }
+.vf i:nth-child(2) { top: 0; right: 0; border-left: 0; border-bottom: 0; }
+.vf i:nth-child(3) { bottom: 0; left: 0; border-right: 0; border-top: 0; }
+.vf i:nth-child(4) { bottom: 0; right: 0; border-left: 0; border-top: 0; }
+.vf-rec { position: absolute; top: 12px; left: 44px; display: flex; align-items: center; gap: 7px; }
+.vf-rec::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #e53935; animation: blink 1.2s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+
+.vf-tc { position: absolute; top: 12px; right: 44px; font-variant-numeric: tabular-nums; }
+.vf-focus { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border: 1.5px solid rgba(255,255,255,.75); animation: focus 4s ease-in-out infinite; }
+@keyframes focus { 0%, 100% { transform: scale(1); } 45% { transform: scale(.82); border-color: #8ef08e; } 60% { transform: scale(.86); } }
+.vf-brand { position: absolute; bottom: 8px; left: 44px; display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 1.15rem; letter-spacing: 0; font-weight: 600; }
+.collage .photo .vf .vf-brand img { width: 30px; object-fit: cover; filter: none; height: 30px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(200,161,101,.6); }
+.vf-brand em { color: var(--gold-soft); }
 
 /* Intro */
 .intro-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(40px, 7vw, 110px); align-items: center; }
