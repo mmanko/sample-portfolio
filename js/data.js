@@ -30,6 +30,8 @@ const CATEGORIES = [
   { slug: "haldi-mehendi", name: "Haldi & Mehendi", cover: 82, blurb: "Colour, laughter and turmeric hands." },
   { slug: "maternity", name: "Maternity", cover: 173, blurb: "Soft light for the wait of a lifetime." },
   { slug: "events", name: "Events & Parties", cover: 195, blurb: "Sangeets, receptions and late nights." },
+  { slug: "song-shoots", name: "Song Shoots", cover: 158, blurb: "Music videos for Punjabi and indie artists." },
+  { slug: "film-shoots", name: "Film Shoots", cover: 184, blurb: "Short films, ads and brand stories." },
 ];
 
 const ALBUMS = [
@@ -54,6 +56,12 @@ const ALBUMS = [
   { slug: "sangeet-night", title: "Sangeet Night", cat: "events", place: "Chandigarh", date: "Oct 2025", cover: 158,
     story: "Choreographed chaos, surprise performances and an aunty who stole the show.",
     photos: [158, 195, 42, 163, 104, 102, 116, 184] },
+  { slug: "dil-da-raah", title: "Dil Da Raah", cat: "song-shoots", place: "Chandigarh", date: "Sep 2025", cover: 158,
+    story: "A Punjabi single shot over two nights: a stage, a crowd of 200 and a lot of fog machine.",
+    photos: [158, 195, 163, 184, 42, 117, 149, 171] },
+  { slug: "last-light", title: "Last Light", cat: "film-shoots", place: "Kasauli", date: "Jul 2025", cover: 184,
+    story: "A 12-minute short film about two strangers on the last bus up the hill. Shot in three days with a crew of six.",
+    photos: [184, 190, 177, 135, 191, 121, 166, 79] },
   { slug: "rhea-dev", title: "Rhea & Dev", cat: "weddings", place: "Goa", date: "Apr 2026", cover: 164,
     story: "A beach wedding that moved indoors for the rain, and was better for it.",
     photos: [164, 124, 13, 16, 199, 37, 146, 156, 21] },
@@ -66,6 +74,8 @@ const FILMS = [
   { title: "Simran & Arjun", kind: "Pre-wedding reel", place: "Punjab", poster: 112, length: "0:45", views: "64K" },
   { title: "Sangeet Night", kind: "Event highlights", place: "Chandigarh", poster: 158, length: "2:30", views: "21K" },
   { title: "Rhea & Dev", kind: "Wedding film", place: "Goa", poster: 164, length: "7:40", views: "39K" },
+  { title: "Dil Da Raah", kind: "Song shoot", place: "Chandigarh", poster: 158, length: "3:48", views: "240K" },
+  { title: "Last Light", kind: "Short film", place: "Kasauli", poster: 184, length: "12:05", views: "18K" },
 ];
 
 const TESTIMONIALS = [

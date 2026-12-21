@@ -3,7 +3,7 @@ Run after editing:  /opt/homebrew/bin/python3 tools/build_pages.py
 Bump V to make browsers fetch fresh CSS/JS after a change."""
 from pathlib import Path
 
-V = "11"
+V = "12"
 ROOT = Path(__file__).resolve().parent.parent
 
 HEAD = """<!DOCTYPE html>
@@ -60,12 +60,12 @@ def page_hero(img, eyebrow, title, text="", crumbs=""):
 PAGES = {}
 
 PAGES["index.html"] = dict(page="home", hero=True, title="SB Films · Wedding Photography & Films (Sample Site)",
-  desc="Candid wedding photography and cinematic films. A sample website with placeholder content.", body=f"""
+  desc="Wedding photography, song shoots and film shoots. A sample website with placeholder content.", body=f"""
   <section class="hero">
     <div class="hero-content">
       <p class="eyebrow">Pre-wedding · Punjab</p>
       <h1></h1>
-      <p class="lead">Candid photography and cinematic films for couples who want to remember how it felt, not just how it looked.</p>
+      <p class="lead">Weddings, pre-weddings, song shoots and films. Photography and cinema that remember how it felt, not just how it looked.</p>
       <div class="hero-actions">
         <a href="portfolio.html" class="btn">View portfolio {ARROW}</a>
         <a href="films.html" class="btn btn-ghost">Watch films</a>
@@ -84,7 +84,7 @@ PAGES["index.html"] = dict(page="home", hero=True, title="SB Films · Wedding Ph
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="marquee-track">
-    {''.join(f'<span>{w}</span>' for w in ['Weddings','Pre-wedding','Haldi','Mehendi','Sangeet','Maternity','Films','Reels']*2)}
+    {''.join(f'<span>{w}</span>' for w in ['Weddings','Pre-wedding','Song shoots','Haldi','Mehendi','Film shoots','Maternity','Reels']*2)}
   </div></div>
 
   <section class="section">
@@ -101,7 +101,7 @@ PAGES["index.html"] = dict(page="home", hero=True, title="SB Films · Wedding Ph
       <div class="reveal d1">
         <p class="eyebrow">More than photos</p>
         <h2>We don't just take pictures. <em>We keep feelings.</em></h2>
-        <p class="muted">SB Films is a small team of photographers and filmmakers. We stay out of the way, notice the quiet moments and turn three days of chaos into a story your grandchildren will want to watch.</p>
+        <p class="muted">SB Films is a small team of photographers and filmmakers: weddings and pre-weddings, maternity, music videos for artists and short films for brands. We stay out of the way, notice the quiet moments and turn three days of chaos into a story your grandchildren will want to watch.</p>
         <a href="about.html" class="link-arrow">Meet the team {ARROW}</a>
         <div class="stats">
           <div><strong data-count="350" data-suffix="+">0</strong><span>Weddings</span></div>
@@ -200,7 +200,7 @@ PAGES["album.html"] = dict(page="album", hero=False, title="Album · SB Films (S
 
 PAGES["films.html"] = dict(page="films", hero=False, title="Films · SB Films (Sample Site)",
   desc="Wedding films, teasers and reels.", body=page_hero(164, "Films", "Moments in <em>motion</em>",
-  "Wedding films, teasers and reels. Press play on any of them.", '<a href="index.html">Home</a> / Films') + f"""
+  "Wedding films, song shoots, short films and reels. Press play on any of them.", '<a href="index.html">Home</a> / Films') + f"""
   <section class="section film-band">
     <div class="container">
       <div class="film-feature reveal" role="button" tabindex="0" aria-label="Play featured film">
@@ -303,6 +303,13 @@ PAGES["packages.html"] = dict(page="packages", hero=False, title="Packages · SB
         <div class="addon reveal d2"><b>Drone coverage</b><span>₹12,000</span></div>
         <div class="addon reveal d3"><b>Extra album</b><span>₹18,000</span></div>
       </div>
+      <div class="section-head reveal" style="margin-top:80px"><p class="eyebrow">Beyond weddings</p><h2>Song &amp; <em>film shoots</em></h2><p class="muted">Music videos for artists and labels, short films, ads and brand stories. Every project is quoted after a call about the script, locations and crew.</p></div>
+      <div class="addons">
+        <div class="addon reveal"><b>Song shoot</b><span>₹60,000 onwards</span></div>
+        <div class="addon reveal d1"><b>Short film / ad</b><span>Custom quote</span></div>
+        <div class="addon reveal d2"><b>Behind the scenes</b><span>₹15,000</span></div>
+        <div class="addon reveal d3"><b>Your project</b><a class="link-arrow" href="contact.html?pkg=Song shoot">Discuss it</a></div>
+      </div>
     </div>
   </section>
 """)
@@ -338,6 +345,8 @@ PAGES["contact.html"] = dict(page="contact", hero=False, title="Contact · SB Fi
             <label><input type="radio" name="type" value="Pre-wedding"><span>Pre-wedding</span></label>
             <label><input type="radio" name="type" value="Maternity"><span>Maternity</span></label>
             <label><input type="radio" name="type" value="Event"><span>Event</span></label>
+            <label><input type="radio" name="type" value="Song shoot"><span>Song shoot</span></label>
+            <label><input type="radio" name="type" value="Film shoot"><span>Film shoot</span></label>
           </div></div>
         <label>Anything else?<textarea name="msg" rows="4" placeholder="Number of days, functions, ideas…"></textarea></label>
         <button class="btn" type="submit">Send on WhatsApp</button>

@@ -106,7 +106,7 @@
   // Moving word marquee under each inner page's hero
   const ph = document.querySelector(".page-hero");
   if (ph) {
-    const words = ["Weddings", "Pre-wedding", "Haldi", "Mehendi", "Sangeet", "Maternity", "Films", "Reels"];
+    const words = ["Weddings", "Pre-wedding", "Song shoots", "Haldi", "Mehendi", "Film shoots", "Maternity", "Reels"];
     ph.insertAdjacentHTML("afterend", `<div class="marquee" aria-hidden="true"><div class="marquee-track">${[...words, ...words].map((w) => `<span>${w}</span>`).join("")}</div></div>`);
   }
 
